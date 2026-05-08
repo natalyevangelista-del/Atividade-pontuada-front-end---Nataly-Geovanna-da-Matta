@@ -1,0 +1,1 @@
+console.log("Página pessoal carregada com sucesso!");
